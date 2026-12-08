@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Our Minecraft Server</title>
+  <meta name="description" content="Join us for an unforgettable adventure in our unique Minecraft world.">
+  <meta name="theme-color" content="#121210">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./javascript/script.js" defer></script>
+</head>
+<body>
+  <!-- Icon sprite (Lucide + Simple Icons paths, the same sets react-icons wraps) -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.1.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="./index.html" data-config="serverName">Minecraft Server</a>
+
+      <ul class="nav-links" id="nav-links" data-nav>
+        <li><a href="./index.html" aria-current="page">Home</a></li>
+        <li><a href="./staff.html">Staff</a></li>
+        <li><a href="./vote.html">Vote</a></li>
+        <li><a href="#" data-link="discord" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="#" data-link="store" target="_blank" rel="noopener">Store</a></li>
+      </ul>
+
+      <div class="nav-end">
+        <button class="status" type="button" data-status data-copy-ip title="Checking server status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-player-count>...</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu" data-menu-toggle>
+          <svg class="icon icon-open"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" data-hero>
+      <div class="hero-content container">
+        <h1>Welcome to Our Minecraft Server</h1>
+        <p class="lead">Join us for an unforgettable adventure in our unique Minecraft world!</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-copy-ip>
+            Join The Server
+            <svg class="icon"><use href="#i-arrow"/></svg>
+          </button>
+          <button class="ip-chip" type="button" data-copy-ip aria-label="Copy server address">
+            <span class="mono" data-config="serverIP">play.example.net</span>
+            <svg class="icon"><use href="#i-copy"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split" aria-labelledby="about-title">
+      <div class="container split-grid">
+        <figure class="split-media">
+          <img data-img="aboutUs" src="./images/character.webp" alt="Minecraft characters" width="648" height="900" loading="lazy" decoding="async">
+        </figure>
+        <div class="split-text">
+          <h2 id="about-title">About Us</h2>
+          <p>Welcome to our Minecraft server! We offer a unique gaming experience with custom plugins, exciting game modes, and a friendly community.</p>
+          <p>Whether you're a builder, adventurer, or competitor, there's something here for everyone. Join us and start your journey today!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="servers-title">
+      <div class="container">
+        <h2 id="servers-title" class="section-title">Our Servers</h2>
+        <ul class="games" data-games role="list"></ul>
+      </div>
+    </section>
+
+    <section class="section split split-reverse" aria-labelledby="community-title">
+      <div class="container split-grid">
+        <figure class="split-media">
+          <img data-img="community" src="./images/friends.webp" alt="Community Image" width="754" height="642" loading="lazy" decoding="async">
+        </figure>
+        <div class="split-text">
+          <h2 id="community-title">Join the Community</h2>
+          <p>Become part of our vibrant Minecraft community! Connect with other players, share your creations, and stay updated on server news and events.</p>
+          <a class="btn btn-primary" href="#" data-link="discord" target="_blank" rel="noopener">
+            <svg class="icon icon-fill"><use href="#i-discord"/></svg>
+            Join Discord
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Play Now</h3>
+        <p>Join our server and start your adventure today!</p>
+      </div>
+      <div class="footer-col">
+        <h3>Links</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="#" data-link="discord" target="_blank" rel="noopener">Discord</a></li>
+          <li><a href="#" data-link="store" target="_blank" rel="noopener">Store</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Store</h3>
+        <p>Support the server and get awesome perks!</p>
+        <a class="btn btn-secondary" href="#" data-link="store" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-bag"/></svg>
+          Shop Now
+        </a>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; <span data-year>2024</span> <span data-config="serverName"></span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast>
+    <svg class="icon"><use href="#i-check"/></svg>
+    <span data-toast-text></span>
+  </div>
+
+  <template id="game-card">
+    <li class="game-card">
+      <img alt="" width="640" height="360" loading="lazy" decoding="async">
+      <div class="game-body">
+        <h3></h3>
+        <p></p>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

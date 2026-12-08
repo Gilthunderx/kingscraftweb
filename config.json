@@ -1,0 +1,34 @@
+{
+  "serverName": "Your Server",
+  "serverIP": "play.example.net",
+  "playerAPIUrl": "https://api.mcsrvstat.us/3/",
+  "discordLink": "https://discord.gg/your-invite",
+  "storeLink": "https://store.example.net",
+  "images": {
+    "hero": "https://staticg.sportskeeda.com/editor/2023/08/59924-16934650851512-1920.jpg",
+    "aboutUs": "./images/character.webp",
+    "community": "./images/friends.webp"
+  },
+  "gameModes": [
+    {
+      "name": "Factions",
+      "imageUrl": "./images/Factions.webp",
+      "description": "Build a base, form a faction and raid your rivals."
+    },
+    {
+      "name": "Skyblock",
+      "imageUrl": "./images/skyblock-opt.webp",
+      "description": "Start on a tiny island in the sky and grow it into an empire."
+    },
+    {
+      "name": "Tycoon",
+      "imageUrl": "./images/tycoon.webp",
+      "description": "Run your own business, earn money and climb the leaderboard."
+    }
+  ],
+  "particles": {
+    "enabled": true,
+    "amount": 60,
+    "color": "#ffffff"
+  }
+}
